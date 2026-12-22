@@ -26,9 +26,17 @@ My goal is to explore how **AI, machine learning, and scientific computing** can
 
 ## 🚀 Featured Project
 
-### WyoParking — AI-Powered Parking Occupancy Monitoring
+## 🚀 Featured Project
 
-A collaborative AI project using YOLO-based vehicle detection and Django to estimate real-time parking availability.
+### [WyoParking — AI-Powered Parking Occupancy Monitoring](https://github.com/imam10709526/WyoParking)
+
+A collaborative research and engineering project that uses YOLO-based vehicle detection, parking-space geometry, and a Django web application to estimate real-time parking availability.
+
+**Technologies:** Python, YOLO, OpenCV, Django
+
+**Collaborators:** Roger Figueroa Quintero and Imam Hussain.
+
+*Note: This repository is currently private. Source code is available only to authorized collaborators.*
 
 **Technologies:** Python, YOLO, OpenCV, Django
 
