@@ -56,11 +56,23 @@ A collaborative research and engineering project that uses YOLO-based vehicle de
 **Collaborators:** Roger Figueroa Quintero and Imam Hussain.
 
 ## 🎯 Future Research Directions
+## 🎯 Research Roadmap
 
-- AI-assisted Semiconductor Device Modeling
-- Machine Learning for Electronic Materials
-- Physics-Informed Machine Learning
-- Data-Driven Analysis of Semiconductor Devices
+My long-term research interests focus on integrating **semiconductor physics, materials science, and artificial intelligence**.
+
+### Semiconductor Device Modeling
+Explore computational analysis of MOSFET characteristics, threshold voltage, leakage current, and device behavior.
+
+### Machine Learning for Materials Science
+Investigate machine learning methods for predicting electronic material properties, including band gaps and structure–property relationships.
+
+### AI-Assisted Semiconductor Research
+Explore data-driven techniques to analyze semiconductor device measurements, simulation results, and performance trends.
+
+### Physics-Informed Machine Learning
+Study approaches that combine physical principles with machine learning for more interpretable scientific models.
+
+*These are planned research directions, not completed projects.*
 
 ## 🤝 Research & Collaboration
 
