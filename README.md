@@ -18,11 +18,24 @@ My goal is to explore how **AI, machine learning, and scientific computing** can
 
 ## 💻 Technical Skills
 
-- **Programming:** Python, C++
-- **AI & Machine Learning:** PyTorch, YOLO, Computer Vision
-- **Web Development:** Django
+## 🔬 Research Expertise & Technical Skills
+
+### Semiconductor Physics & Materials Science
+- Semiconductor Device Physics
+- MOSFETs and PN Junctions
+- Electronic Materials and Device Characteristics
+- Quantum Mechanics and Solid-State Physics
+
+### Artificial Intelligence & Scientific Computing
+- Machine Learning and Computer Vision
+- PyTorch and YOLO
+- Scientific Data Analysis and Visualization
+- AI Applications in Semiconductor and Materials Research (Research Interest)
+
+### Programming & Development Tools
+- **Languages:** Python, C++
+- **Frameworks:** Django
 - **Tools:** Git, GitHub, VS Code
-- **Scientific Background:** Semiconductor Physics, Quantum Mechanics, Device Physics
 
 ## 🚀 Featured Project
 
